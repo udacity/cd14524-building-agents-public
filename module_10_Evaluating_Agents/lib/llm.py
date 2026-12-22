@@ -16,7 +16,7 @@ from lib.tooling import Tool
 class LLM:
     def __init__(
         self,
-        model: str = "gpt-4o-mini",
+        model: str = "gpt-6-luna",
         temperature: float = 0.0,
         tools: Optional[List[Tool]] = None,
         api_key: Optional[str] = None
@@ -41,6 +41,7 @@ class LLM:
     def _build_payload(self, messages: List[BaseMessage]) -> Dict[str, Any]:
         payload = {
             "model": self.model,
+            "reasoning_effort": "none",
             "temperature": self.temperature,
             "messages": [m.dict() for m in messages],
         }

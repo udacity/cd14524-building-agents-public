@@ -65,7 +65,7 @@ class AgentEvaluator:
     """Comprehensive agent evaluation framework"""
     
     def __init__(self):
-        self.llm_judge = LLM(model="gpt-4o-mini")
+        self.llm_judge = LLM(model="gpt-6-luna")
     
     def evaluate_final_response(self, 
                           test_case: TestCase, 
